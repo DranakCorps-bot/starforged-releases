@@ -1,0 +1,12 @@
+{
+  "tag_name": "v0.1.1",
+  "draft": false,
+  "prerelease": false,
+  "assets": [
+    {
+      "name": "StarForged.exe",
+      "size": 324510718,
+      "digest": "sha256:6efc097e6779719b6a6478342585970a38002389e10d94a25c27aa54831ba0df"
+    }
+  ]
+}
