@@ -1,39 +1,56 @@
 # StarForged
 
-[Download StarForged.exe for Windows x64](https://github.com/DranakCorps-bot/starforged-releases/releases/latest/download/StarForged.exe) · [Release notes](https://github.com/DranakCorps-bot/starforged-releases/releases/latest)
+[Download StarForged.exe for Windows x64](https://github.com/DranakCorps-bot/starforged-releases/releases/latest/download/StarForged.exe) · [Latest release notes](https://github.com/DranakCorps-bot/starforged-releases/releases/latest)
 
-Your ship is your character in this single-player space action RPG. Fly through six systems and 18 sectors, explore stations, blast wrecks and asteroids, research new technology and challenge the Vigil fleet. Each pilot has a persistent, generated universe.
+A single-player space action RPG with three pilot saves. This repository distributes Windows builds. Source code is private.
 
-Run **StarForged.exe** to start the game. The launcher extracts the game on first use and checks for updates on startup. You can play offline. This prototype is unsigned.
+## Download once
 
-## First flight
+Save **StarForged.exe** and open that same file whenever you want to play. The launcher checks for a newer stable version, downloads it if needed, verifies the file and launches the game. Updates are cached under `%LOCALAPPDATA%\StarForged\Launcher`. The original EXE stays in place. If the network is unavailable, a normal launch tries the newest intact cached update, then the bundled game.
 
-New pilots start at **Choose a ship class**. Pick a class, select a hull, adjust its proportions and paint, then name your pilot and ship. You can rotate and zoom the preview. If you have a save, use **Change class and customize ship** on the registry screen. The changes apply when you select **Save refit and fly**.
+The Windows executable is unsigned. Each release ships the complete game. Allow space for the download and extracted files. Pilot data lives separately in `%LOCALAPPDATA%\StarForged\Saved\SaveGames`.
 
-Open **Navigation** and choose **Haven / Service dock** and **Supercruise**. The pilot will turn, accelerate and slow for the approach. Dock when prompted to repair and refit. Try the transit tube or the salvage vault next. Survey each site once per sector for alloy, data and experience.
+## Five-minute salvage runs
 
-Choose any sector and destination to mark a waypoint, fly there, or charge a hyperspace jump. Normal flight and supercruise cross sector boundaries in open space. A jump takes 2.6 seconds to charge, requires 450 m of clearance to the destination and has a 16-second cooldown. Select a local wormhole to fly to its entrance, then interact to cross immediately.
+Choose any of 21 hulls. Your first ship comes with a unique starting weapon and its matching tool. Customize the proportions, colors, markings and engine glow, then register your callsign. **Customize ship** at the registry changes an existing hull without changing the weapons you own.
+
+At **Rook**, select a weapon, then choose **Fit** on an empty mount. Try adding Stormwire and Flare Pods to your starting loadout. Choose **Launch salvage** for a five-minute run, or **Free flight** for open exploration. Returning pilots can open Rook with **V** or **D-pad Left** during free flight.
+
+- Fly within 34.5 m of asteroids and wrecks to start the automatic cutter. Fly through the drops to collect alloy and data. Derelicts give more data.
+- Your weapons fire in all directions. Lock priority targets and dodge the warning beams. Every 12 pirates or 8 raiders pays a bounty.
+- Destroy flagships at 1:00, 2:30 and 4:15 elapsed to unlock signatures. You can fit one signature at a time.
+- Survive for five minutes or fly to the gold **Rook** marker and dock early to bank the haul. Destruction or abandoning the run costs the whole unbanked haul. Permanent boss unlocks are yours to use on the next launch.
+- At the freighter spend alloy and data on 30 weapons and 30 passive tools. Rank 5 weapons ascend with the matching tool equipped. Fuse two ascended weapons into one mount. Rank 3 tools can fuse too. Pair both matching tools to empower a weapon fusion.
+
+## Free flight
+
+Fly through 18 persistent sectors, survey planets from orbit, explore Haven station, or mine by hand. Select a site on the map, plot a course and choose **Supercruise**. Steering takes over from autopilot. Pull back to brake. Choose a local wormhole for a shortcut or select a distant destination and jump. Open **Modules & Research** at Rook to fit recovered parts and research upgrades.
 
 ## Controls
 
-| Action | Keyboard and mouse | Xbox-style controller |
+| Action | Keyboard and mouse | Xbox or compatible |
 | --- | --- | --- |
-| Move through menus, confirm, go back | Arrows, Enter, Esc or click | D-pad or left stick, A, B |
-| Steer | Mouse or arrow keys | Right stick |
-| Forward, reverse and strafe | W/S, A/D | Left stick |
-| Descend, ascend, boost | Ctrl, Space, Shift | LB, RB, click left stick |
-| Cycle, track, clear target | Tab, hold right mouse, X | Click right stick, hold LT, View + click right stick |
-| Cannon or mining beam, torpedo, Aegis, class skill | Left mouse or 1, 2, 3, 4 | RT, X, B, Y |
-| Toggle each ability's auto fire | F5–F8 or left Alt + 1–4 | Hold View and press RT, X, B or Y |
-| Find salvage | R | D-pad Down |
-| Interact, dock, mark, survey, cross a wormhole | F | A |
-| Navigation, shipyard | M, I | D-pad Right, D-pad Left |
-| Toggle autopilot | G | View + D-pad Up |
-| Toggle supercruise | Z | D-pad Up |
-| Charge or cancel a jump to a marked destination | J | View + A |
-| Change camera, toggle HUD | C, H | View + D-pad Left, View + D-pad Right |
-| Pause and help | Esc, F1 | Menu, Controller Guide |
+| Navigate and confirm | Click or arrows and Enter | D-pad or left stick, A |
+| Back | Esc | B |
+| Rotate and zoom the ship preview | Drag and mouse wheel | Right stick and triggers |
+| Browse freighter categories and pages | Tab and Page Up/Down | Y and LB/RB |
+| Steer | Mouse or arrows | Right stick |
+| Thrust, reverse and strafe | W/S and A/D | Left stick |
+| Rise and descend | Space and Ctrl | RB and LB |
+| **Boost** | **Shift** | **A or click left stick** |
+| Cycle, track and clear target | Tab, hold right mouse, X | Click right stick, hold LT, View + click right stick |
+| Fire mounts 1–4 | Left mouse or 1, then 2, 3, 4 | RT, X, B, Y |
+| Change auto fire per mount | F5–F8 or Alt + 1–4 | View + RT, X, B or Y |
+| Ping nearest salvage | R | D-pad Down away from a dock, gate or site |
+| Dock, survey or cross a wormhole | F | D-pad Down when prompted |
+| Mark a landmark | F | View + D-pad Down |
+| Open freighter or navigation in free flight | V or M | D-pad Left or Right |
+| Autopilot | G | View + D-pad Up |
+| Supercruise | Z | D-pad Up |
+| Charge or cancel a jump | J | View + A |
+| Change camera and toggle HUD | C and H | View + D-pad Left or Right |
+| Pause and controls | Esc and F1 | Menu and Controller Guide |
 
-Steering overrides autopilot. Pull back to brake in supercruise. For mining, ping the nearest asteroid or wreck, hold track and fly close to reveal the weak point. Fire manually, then approach the glowing drop to collect it.
+In free flight, ping salvage, hold track and fly close to reveal the weak point. Hold primary fire over it, then approach the glowing drop to collect it.
 
-Saves live in `%LOCALAPPDATA%\StarForged\Saved\SaveGames`. Exploration is ship-based and includes orbital stations and planetary flybys. Surface landings, walking inside stations and multiplayer are outside this build.
+This build supports orbital flybys and station docking. Surface landings, on-foot exploration and multiplayer are outside this build.
