@@ -2,24 +2,38 @@
 
 [Download StarForged.exe for Windows x64](https://github.com/DranakCorps-bot/starforged-releases/releases/latest/download/StarForged.exe) · [Release notes](https://github.com/DranakCorps-bot/starforged-releases/releases/latest)
 
-Choose a ship, explore a galaxy seeded for your pilot, and hunt the Vigil fleet. This is the first single-player prototype. Each save contains six systems, 18 orbital sectors, and a network of wormholes. You can mix any of five ship classes with 21 hull lineages.
+Your ship is your character in this single-player space action RPG. Fly through six systems and 18 sectors, explore stations, blast wrecks and asteroids, research new technology and challenge the Vigil fleet. Each pilot has a persistent, generated universe.
+
+Run **StarForged.exe** to start the game. The launcher extracts the game on first use and checks for updates on startup. You can play offline. This prototype is unsigned.
 
 ## First flight
 
-1. Run **StarForged.exe**. The launcher extracts the game on first use and checks for updates each time you start it. You can play offline. This early build is unsigned.
-2. Choose a save slot, class and hull. Select **Launch**.
-3. Press **R**, then hold the right mouse button to face the nearest wreck or asteroid. Approach until its core is exposed. Hold the left mouse button to break it and fly toward the beacon to collect the drop.
-4. Press **I** to compare modules and research upgrades. Press **M** to choose a wormhole, then **F** when you reach it.
+New pilots start at **Choose a ship class**. Pick a class, select a hull, adjust its proportions and paint, then name your pilot and ship. You can rotate and zoom the preview. If you have a save, use **Change class and customize ship** on the registry screen. The changes apply when you select **Save refit and fly**.
 
-| Controls | Action |
-| --- | --- |
-| Mouse, W / S, A / D | Steer, apply thrust and strafe |
-| Space / Ctrl, Shift | Climb or descend, boost in the current direction |
-| Tab, right mouse, X | Cycle targets, track, release |
-| 1–4 | Cannon, torpedo, Aegis and class ability |
-| F5–F8 | Switch each ability between auto and manual |
-| I, M, G | Shipyard, star chart, gate cruise |
-| C, H | Cycle camera position, show or hide flight instruments |
-| F1, Esc | Flight manual, pause and save |
+Open **Navigation** and choose **Haven / Service dock** and **Supercruise**. The pilot will turn, accelerate and slow for the approach. Dock when prompted to repair and refit. Try the transit tube or the salvage vault next. Survey each site once per sector for alloy, data and experience.
 
-Saves live in `%LOCALAPPDATA%\StarForged\Saved\SaveGames`. Use the same launcher for subsequent updates. Planets are orbital destinations. Surface landings and multiplayer are outside this build.
+Choose any sector and destination to mark a waypoint, fly there, or charge a hyperspace jump. Normal flight and supercruise cross sector boundaries in open space. A jump takes 2.6 seconds to charge, requires 450 m of clearance to the destination and has a 16-second cooldown. Select a local wormhole to fly to its entrance, then interact to cross immediately.
+
+## Controls
+
+| Action | Keyboard and mouse | Xbox-style controller |
+| --- | --- | --- |
+| Move through menus, confirm, go back | Arrows, Enter, Esc or click | D-pad or left stick, A, B |
+| Steer | Mouse or arrow keys | Right stick |
+| Forward, reverse and strafe | W/S, A/D | Left stick |
+| Descend, ascend, boost | Ctrl, Space, Shift | LB, RB, click left stick |
+| Cycle, track, clear target | Tab, hold right mouse, X | Click right stick, hold LT, View + click right stick |
+| Cannon or mining beam, torpedo, Aegis, class skill | Left mouse or 1, 2, 3, 4 | RT, X, B, Y |
+| Toggle each ability's auto fire | F5–F8 or left Alt + 1–4 | Hold View and press RT, X, B or Y |
+| Find salvage | R | D-pad Down |
+| Interact, dock, mark, survey, cross a wormhole | F | A |
+| Navigation, shipyard | M, I | D-pad Right, D-pad Left |
+| Toggle autopilot | G | View + D-pad Up |
+| Toggle supercruise | Z | D-pad Up |
+| Charge or cancel a jump to a marked destination | J | View + A |
+| Change camera, toggle HUD | C, H | View + D-pad Left, View + D-pad Right |
+| Pause and help | Esc, F1 | Menu, Controller Guide |
+
+Steering overrides autopilot. Pull back to brake in supercruise. For mining, ping the nearest asteroid or wreck, hold track and fly close to reveal the weak point. Fire manually, then approach the glowing drop to collect it.
+
+Saves live in `%LOCALAPPDATA%\StarForged\Saved\SaveGames`. Exploration is ship-based and includes orbital stations and planetary flybys. Surface landings, walking inside stations and multiplayer are outside this build.
