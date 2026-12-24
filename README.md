@@ -10,16 +10,18 @@ Save **StarForged.exe** and open that same file whenever you want to play. The l
 
 The Windows executable is unsigned. Each release ships the complete game. Allow space for the download and extracted files. Pilot data lives separately in `%LOCALAPPDATA%\StarForged\Saved\SaveGames`.
 
-## Five-minute salvage runs
+## Salvage in 2:30
 
 Choose any of 21 hulls. Your first ship comes with a unique starting weapon and its matching tool. Customize the proportions, colors, markings and engine glow, then register your callsign. **Customize ship** at the registry changes an existing hull without changing the weapons you own.
 
-At **Rook**, select a weapon, then choose **Fit** on an empty mount. Try adding Stormwire and Flare Pods to your starting loadout. Choose **Launch salvage** for a five-minute run, or **Free flight** for open exploration. Returning pilots can open Rook with **V** or **D-pad Left** during free flight.
+At **Rook**, select a weapon, then choose **Fit** on an empty mount. Try adding Stormwire and Flare Pods to your starting loadout. Choose **Launch salvage** for a 2:30 run, or **Free flight** for open exploration. Returning pilots can open Rook with **V** or **D-pad Left** during free flight.
 
-- Fly within 34.5 m of asteroids and wrecks to start the automatic cutter. Fly through the drops to collect alloy and data. Derelicts give more data.
-- Your weapons fire in all directions. Lock priority targets and dodge the warning beams. Every 12 pirates or 8 raiders pays a bounty.
-- Destroy flagships at 1:00, 2:30 and 4:15 elapsed to unlock signatures. You can fit one signature at a time.
-- Survive for five minutes or fly to the gold **Rook** marker and dock early to bank the haul. Destruction or abandoning the run costs the whole unbanked haul. Permanent boss unlocks are yours to use on the next launch.
+- Fly within 34.5 m of asteroids and wrecks to start the automatic cutter. Collect drops for 16 alloy and 4 data from an exposed deposit, or 30 alloy and 9 data from a derelict, before bonuses.
+- Auto fire covers all directions. Watch for Shrike dives, flak spreads and piercing rail shots. Follow the green repair beam to find a Mender. Boost with **Shift** or **A** to dodge.
+- Ordinary kills pay 1 alloy each and 1 data every eighth kill. Bounties for every 12 pirates or 8 raiders add 5 alloy, 1 data and up to 24 shield.
+- Flagships arrive 30, 75 and 127 seconds into the wave. New signatures are permanent. Choose **Equip now** to fill a free mount at no cost or keep the weapon for later. Only one signature fits at a time.
+- Open the hangar with **V** or **D-pad Left** to pause and refit. Upgrades and research cost 50% extra during a wave, rounded up. Installs and fusions cost 4 alloy and 1 data each. The hangar spends your current haul first, then banked reserves.
+- Survive until time runs out for a bonus of 50 alloy and 10 data. To bank the haul early, dock at the gold **Rook** marker and choose **Extract**. Destruction or abandoning a wave forfeits your unbanked haul. You keep purchases and boss unlocks.
 - At the freighter spend alloy and data on 30 weapons and 30 passive tools. Rank 5 weapons ascend with the matching tool equipped. Fuse two ascended weapons into one mount. Rank 3 tools can fuse too. Pair both matching tools to empower a weapon fusion.
 
 ## Free flight
@@ -44,7 +46,8 @@ Fly through 18 persistent sectors, survey planets from orbit, explore Haven stat
 | Ping nearest salvage | R | D-pad Down away from a dock, gate or site |
 | Dock, survey or cross a wormhole | F | D-pad Down when prompted |
 | Mark a landmark | F | View + D-pad Down |
-| Open freighter or navigation in free flight | V or M | D-pad Left or Right |
+| Open hangar in flight or during a wave | V | D-pad Left |
+| Open navigation in free flight | M | D-pad Right |
 | Autopilot | G | View + D-pad Up |
 | Supercruise | Z | D-pad Up |
 | Charge or cancel a jump | J | View + A |
@@ -52,5 +55,3 @@ Fly through 18 persistent sectors, survey planets from orbit, explore Haven stat
 | Pause and controls | Esc and F1 | Menu and Controller Guide |
 
 In free flight, ping salvage, hold track and fly close to reveal the weak point. Hold primary fire over it, then approach the glowing drop to collect it.
-
-This build supports orbital flybys and station docking. Surface landings, on-foot exploration and multiplayer are outside this build.
