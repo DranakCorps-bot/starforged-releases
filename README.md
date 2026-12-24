@@ -26,6 +26,10 @@ At **Rook**, select a weapon, then choose **Fit** on an empty mount. Try adding 
 
 ## Free flight
 
+Every six orbits include an amber belt, glacial fields, volcanic rock, teal nebulae, violet dust and ochre clouds. Look for ring shadows and lights along the dark coasts. Near the belt, explosions illuminate the surrounding dust. Ice and basalt break apart into mining debris.
+
+Existing pilots keep familiar landmarks in visited sectors. Unexplored sectors and new saves have more varied planet, moon, freighter and wormhole locations.
+
 Fly through 18 persistent sectors, survey planets from orbit, explore Haven station, or mine by hand. Select a site on the map, plot a course and choose **Supercruise**. Steering takes over from autopilot. Pull back to brake. Choose a local wormhole for a shortcut or select a distant destination and jump. Open **Modules & Research** at Rook to fit recovered parts and research upgrades.
 
 ## Controls
