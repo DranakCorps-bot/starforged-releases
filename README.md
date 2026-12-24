@@ -2,42 +2,44 @@
 
 [Download StarForged.exe for Windows x64](https://github.com/DranakCorps-bot/starforged-releases/releases/latest/download/StarForged.exe) · [Latest release notes](https://github.com/DranakCorps-bot/starforged-releases/releases/latest)
 
-A single-player space survival game with fresh runs and permanent boss weapons. This repository distributes Windows builds. Source code is private.
+StarForged is a single-player space action RPG. Follow a missing civilian convoy, chart a galaxy, and turn salvaged hardware into your own ship build. This repository distributes Windows builds. Source code is private.
 
 ## Download once
 
 Save **StarForged.exe** and open that same file whenever you want to play. The launcher checks for a newer stable version, downloads it if needed, verifies the file and launches the game. Updates are cached under `%LOCALAPPDATA%\StarForged\Launcher`. The original EXE stays in place. If the network is unavailable, a normal launch tries the newest intact cached update, then the bundled game.
 
-The Windows executable is unsigned. Each release ships the complete game. Allow space for the download and extracted files. Unlocks and settings live separately in `%LOCALAPPDATA%\StarForged\Saved\SaveGames`.
+The Windows executable is unsigned. Each release ships the complete game. Allow space for the download and extracted files. Your galaxies, unlocks and settings live separately in `%LOCALAPPDATA%\StarForged\Saved\SaveGames`.
 
-## Salvage in 2:30
+## The Borrowed Sky
 
-Pick one of 21 ships and press **Start Run** to fly straight into a 2:30 wave. Each hull starts with its own weapon and matching tool. Paint, markings and proportions are optional. To bring a signature weapon, open **Loadout → Signatures** first, select the weapon, then choose **Fit** on an empty mount.
+Two knocks. One. Two. Rook's engineer recognises the signal from her little brother's bunk. His convoy vanished nineteen years ago. Now the man answering is older than she is.
 
-Survive or extract, refit at Rook and choose **Next Wave** to continue with your build. You're out when your ship is destroyed, including in free flight. Ending the run or quitting also resets your equipment, ranks, resources, research and map. There are no saved pilots, XP levels or checkpoints. **Retry** keeps your ship design in memory and starts with fresh equipment.
+Choose an empty galaxy and one of 21 hulls, then press **Begin Story**. The three acts contain 36 missions. The 18 sectors of your galaxy remember your surveys, salvage, ship, research, discoveries and story decisions. You can keep exploring after the final act. There are no character levels.
 
-Flagship signatures and your audio, camera, aim and auto-fire settings carry over. The first launch imports the combined signature collection from earlier saves and settings from the first readable pilot slot. Old saves stay untouched.
+- Open **Flight Log** with **L** or **View + Menu**. Plot a course with **T** or **View + RB**. The gold marker follows the current objective. Use **F** or **D-pad Down** when prompted to make contact.
+- Choose **Explore** in the log to set the story aside. Fly between sectors, take a wormhole, or open the navigation chart to supercruise or jump to a distant site.
+- At Rook, fit extra weapons to your empty mounts. The first four standard guns are available immediately. **Modules & Research** lets you compare loot, equip relics and spend your alloy and data. Rare and relic overflow goes into module storage.
+- Open the freighter to change your hull without resetting your build. Research and gear belong to that galaxy. Boss signatures and control preferences carry across galaxies.
+- If your campaign ship is destroyed, Rook recovers it for 10% of unspent alloy and data, rounded down. You keep your gear and completed objectives.
+
+## Optional survival
+
+Open the freighter and select **Survival 2:30** for an optional timed salvage wave. Survive or extract to bring back your haul and ship upgrades. Defeat, abandonment or closing the game during a wave restores your pre-wave build. New boss signatures always stay.
 
 - Fly within 34.5 m of asteroids and wrecks to start the automatic cutter. Collect drops for 16 alloy and 4 data from an exposed deposit, or 30 alloy and 9 data from a derelict, before bonuses.
 - Auto fire covers all directions. Watch for Shrike dives, flak spreads and piercing rail shots. Follow the green repair beam to find a Mender. Boost with **Shift** or **A** to dodge.
 - Ordinary kills pay 1 alloy each and 1 data every eighth kill. Bounties for every 12 pirates or 8 raiders add 5 alloy, 1 data and up to 24 shield.
 - Flagships arrive 30, 75 and 127 seconds into the wave. New signatures are permanent. Choose **Equip now** to fill a free mount at no cost or keep the weapon for later. Only one signature fits at a time.
 - Open the hangar with **V** or **D-pad Left** to pause and refit. Upgrades and research cost 50% extra during a wave, rounded up. Installs and fusions cost 4 alloy and 1 data each. The hangar spends your current haul first, then banked reserves.
-- Survive until time runs out for a bonus of 50 alloy and 10 data. To bank the haul early, dock at the gold **Rook** marker and choose **Extract**. Your haul and purchases last through the remaining waves of this run.
+- Survive until time runs out for a bonus of 50 alloy and 10 data. To bank the haul early, dock at the gold **Rook** marker and choose **Extract**. Your haul and upgrades return to your galaxy.
 - At the freighter spend alloy and data on 30 weapons and 30 passive tools. Rank 5 weapons ascend with the matching tool equipped. Fuse two ascended weapons into one mount. Rank 3 tools can fuse too. Pair both matching tools to empower a weapon fusion.
-
-## Free flight
-
-Every six orbits include an amber belt, glacial fields, volcanic rock, teal nebulae, violet dust and ochre clouds. Look for ring shadows and lights along the dark coasts. Near the belt, explosions illuminate the surrounding dust. Ice and basalt break apart into mining debris.
-
-Choose **Free Flight** at Rook to explore the 18 sectors generated for this run, survey planets from orbit, explore Haven station, or mine by hand. Select a site on the map, plot a course and choose **Supercruise**. Steering takes over from autopilot. Pull back to brake. Choose a local wormhole for a shortcut or select a distant destination and jump. Open **Modules & Research** at Rook to fit recovered parts and research upgrades.
 
 ## Controls
 
 | Action | Keyboard and mouse | Xbox or compatible |
 | --- | --- | --- |
 | Navigate and confirm | Click or arrows and Enter | D-pad or left stick, A |
-| Launch from ship selection | Space | Menu |
+| Begin story from ship selection | Space | Menu |
 | Open loadout from ship selection | V | X |
 | Switch hull and paint tabs | Tab | LB and RB |
 | Back | Esc | B |
@@ -54,6 +56,7 @@ Choose **Free Flight** at Rook to explore the 18 sectors generated for this run,
 | Dock, survey or cross a wormhole | F | D-pad Down when prompted |
 | Mark a landmark | F | View + D-pad Down |
 | Open hangar in flight or during a wave | V | D-pad Left |
+| Flight log and story course | L and T | View + Menu and View + RB |
 | Open navigation in free flight | M | D-pad Right |
 | Autopilot | G | View + D-pad Up |
 | Supercruise | Z | D-pad Up |
